@@ -1,1 +1,1 @@
-Welcome to the sportsstore wiki!!!!
+Welcome to the sportsstore wiki!
